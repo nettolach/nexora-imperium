@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Distrito Hamburgueria — Centro Histórico de Paranaguá | Conceito</title>
+<meta name="description" content="Conceito de página para a Distrito Hamburgueria, no Centro Histórico de Paranaguá: aberto de terça a domingo, das 18h30 às 23h30.">
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --noite:#0d0f14; --noite2:#151922; --ambar:#f0a02c; --ambar2:#ffbe55;
+    --papel:#f3f1ec; --texto:#171a20; --suave:#6a6f7a; --linha:rgba(23,26,32,.12);
+    --titulo:"Arial Black","Segoe UI",system-ui,sans-serif;
+    --sans:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--papel);color:var(--texto);font-family:var(--sans);line-height:1.6}
+  a{color:inherit}
+  .faixa{background:var(--ambar);color:#12141a;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:.5rem 1rem;font-weight:700}
+  header{background:
+     radial-gradient(ellipse at 75% 10%, rgba(240,160,44,.22), transparent 50%),
+     radial-gradient(ellipse at 10% 90%, rgba(240,160,44,.10), transparent 45%),
+     var(--noite);
+     color:#f7f4ee;padding:3.6rem 1.25rem 3.2rem;position:relative;overflow:hidden}
+  header .linha{position:absolute;left:0;right:0;top:0;height:3px;background:var(--ambar)}
+  .wrap{max-width:1080px;margin:0 auto}
+  .marca{display:inline-block;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ambar2);border:1px solid rgba(240,160,44,.4);padding:.4rem .8rem;border-radius:3px}
+  h1{font-family:var(--titulo);font-size:clamp(2.4rem,9vw,5.4rem);line-height:.92;letter-spacing:-.03em;text-transform:uppercase;margin:1.5rem 0 .9rem}
+  h1 span{display:block;color:var(--ambar)}
+  .sub{font-size:clamp(1rem,2.4vw,1.2rem);color:#c3c7d1;max-width:40ch}
+  .status{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.8rem;font-size:.88rem;color:#d7dbe3;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:.55rem 1rem;border-radius:999px}
+  .ponto{width:8px;height:8px;border-radius:50%;background:#5bd67a;box-shadow:0 0 0 4px rgba(91,214,122,.18)}
+  main{padding:0 1.25rem 3.5rem}
+  section{padding:3rem 0;border-bottom:1px solid var(--linha)}
+  section:last-of-type{border-bottom:0}
+  .olho{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#a86a12;font-weight:800;margin-bottom:.5rem}
+  h2{font-family:var(--titulo);text-transform:uppercase;font-size:clamp(1.6rem,4.4vw,2.4rem);letter-spacing:-.02em;line-height:1.05;margin:0 0 1.1rem}
+  .grade{display:grid;gap:2rem;grid-template-columns:1fr}
+  @media(min-width:840px){.grade{grid-template-columns:1fr 1fr;gap:3rem}}
+  .bloco{background:#fff;border:1px solid var(--linha);border-radius:10px;padding:1.5rem}
+  .bloco h3{font-size:1.05rem;margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.06em}
+  ul.lista{list-style:none;padding:0;margin:0}
+  ul.lista li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px dashed var(--linha);font-size:.96rem}
+  ul.lista li:last-child{border-bottom:0}
+  ul.lista span:first-child{color:var(--suave)}
+  .passos{list-style:none;padding:0;margin:0;counter-reset:p}
+  .passos li{counter-increment:p;position:relative;padding:.9rem 0 .9rem 3rem;border-bottom:1px solid var(--linha)}
+  .passos li:last-child{border-bottom:0}
+  .passos li::before{content:counter(p);position:absolute;left:0;top:.8rem;width:2rem;height:2rem;border-radius:50%;background:var(--noite);color:var(--ambar);font-weight:800;font-size:.85rem;display:grid;place-items:center}
+  .cta{background:var(--noite);color:#f3f1ec;border-radius:12px;padding:2.2rem 1.6rem;text-align:center}
+  .cta h3{font-family:var(--titulo);text-transform:uppercase;font-size:1.4rem;margin:0 0 .6rem}
+  .cta p{color:#b9bec9;margin:0 0 1.4rem;font-size:.94rem}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;text-decoration:none;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;padding:.95rem 1.5rem;border-radius:5px;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-ambar{background:var(--ambar);color:#12141a}
+  .btn-ambar:hover{background:var(--ambar2)}
+  .btn-vazio{border:1px solid rgba(255,255,255,.35);color:#f3f1ec}
+  .btn-escuro{background:var(--noite);color:#f3f1ec}
+  footer{background:var(--noite);color:#9aa0ac;padding:2.4rem 1.25rem 3rem;font-size:.85rem}
+  footer strong{color:#f3f1ec}
+  .aviso{border-top:1px solid rgba(255,255,255,.12);margin-top:1.5rem;padding-top:1.3rem;font-size:.77rem;color:#7d838f;line-height:1.7}
+</style>
+</head>
+<body>
+
+<div class="faixa">Conceito demonstrativo · Nexora Imperium · não é o site oficial</div>
+
+<header>
+  <div class="linha"></div>
+  <div class="wrap">
+    <div class="marca">Paranaguá · Centro Histórico</div>
+    <h1>Distrito<span>Hamburgueria</span></h1>
+    <p class="sub">Hamburguer artesanal no Centro Histórico. Aberto de terça a domingo, das 18h30 às 23h30.</p>
+    <div class="status"><span class="ponto"></span> Funciona à noite · terça a domingo</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="casa">
+    <div class="grade">
+      <div>
+        <div class="olho">A casa</div>
+        <h2>Uma hamburgueria de bairro, no coração da cidade</h2>
+        <p>A Distrito fica no Centro Histórico de Paranaguá e atende à noite, de terça a domingo. O salão é pequeno e o movimento se concentra depois das 19h.</p>
+        <p>Esta página reúne o que o cliente procura antes de sair de casa: horário, endereço, cardápio e o canal para pedir.</p>
+      </div>
+      <div class="bloco">
+        <h3>Horário</h3>
+        <ul class="lista">
+          <li><span>Terça a domingo</span><span>18h30 — 23h30</span></li>
+          <li><span>Segunda-feira</span><span>fechado</span></li>
+        </ul>
+        <p style="margin:1.2rem 0 0;font-size:.84rem;color:var(--suave)">Horário informado pelo estabelecimento no cadastro municipal de turismo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cardapio">
+    <div class="grade">
+      <div>
+        <div class="olho">Cardápio</div>
+        <h2>O que sai da chapa</h2>
+        <p>O cardápio é o item que mais pesa na decisão de quem pede hamburguer à noite. Aqui entrariam os lanches da casa, com nome, ingredientes e valor atualizados pelo próprio estabelecimento.</p>
+        <ul class="passos">
+          <li><strong>Lanches da casa</strong> — nome, pão, carne e acompanhamentos.</li>
+          <li><strong>Porções e bebidas</strong> — para dividir na mesa.</li>
+          <li><strong>Pedidos</strong> — retirada no balcão ou entrega, conforme a casa definir.</li>
+        </ul>
+        <p style="font-size:.86rem;color:var(--suave);margin-top:1.2rem">Itens e valores a serem confirmados pela Distrito antes de qualquer publicação.</p>
+      </div>
+      <div class="cta">
+        <h3>Pedir ou tirar dúvida</h3>
+        <p>O canal oficial da casa é a página no Facebook.</p>
+        <a class="btn btn-ambar" href="https://www.facebook.com/distritohamburgueria/" target="_blank" rel="noopener">Abrir página no Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde">
+    <div class="grade">
+      <div>
+        <div class="olho">Endereço</div>
+        <h2>Rua Baroneza do Cerro Azul</h2>
+        <p>Centro Histórico, Paranaguá — PR. O número será incluído aqui, junto com o ponto de referência, assim que confirmado pela casa.</p>
+        <p><a class="btn btn-escuro" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Baroneza+do+Cerro+Azul+Centro+Hist%C3%B3rico+Paranagu%C3%A1+PR" target="_blank" rel="noopener">Abrir no mapa</a></p>
+      </div>
+      <div class="bloco">
+        <h3>Antes de sair de casa</h3>
+        <p style="margin:0;font-size:.93rem;color:var(--suave)">Confirme o horário na página oficial. Em feriados e datas de jogo, o atendimento pode mudar.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0 0 .4rem"><strong>Distrito Hamburgueria</strong> · Rua Baroneza do Cerro Azul · Centro Histórico · Paranaguá — PR</p>
+    <p style="margin:0"><a href="https://www.facebook.com/distritohamburgueria/" target="_blank" rel="noopener">facebook.com/distritohamburgueria</a></p>
+    <div class="aviso">
+      Conceito demonstrativo desenvolvido pela Nexora Imperium. Não é o site oficial da empresa.<br>
+      Dados de horário e endereço extraídos do cadastro público da Secretaria Municipal de Cultura e Turismo de Paranaguá em 13/12/2026. Nenhuma imagem do estabelecimento foi utilizada.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

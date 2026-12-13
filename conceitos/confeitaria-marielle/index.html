@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confeitaria Marielle — Encomendas em Paranaguá | Conceito</title>
+<meta name="description" content="Conceito de página para a Confeitaria Marielle, no Centro Histórico de Paranaguá: encomendas, horário e contato.">
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --vinho:#5b1f2a; --vinho2:#7a2b3a; --rosa:#c98a92; --creme:#fbf6f1;
+    --texto:#33262a; --suave:#7d6a6e; --linha:rgba(51,38,42,.12); --dourado:#b08a4a;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--creme);color:var(--texto);font-family:var(--sans);line-height:1.65}
+  a{color:inherit}
+  .faixa{background:var(--vinho);color:#f2e6e4;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:.5rem 1rem}
+  header{padding:3.5rem 1.25rem 4rem;background:
+      radial-gradient(circle at 80% 15%, rgba(201,138,146,.28), transparent 50%),
+      linear-gradient(160deg,#fdf9f5 0%,#f7ede8 60%,#f3e4e0 100%);
+      position:relative;overflow:hidden}
+  header::before{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(91,31,42,.13);border-radius:50%;right:-140px;top:-120px}
+  header::after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(91,31,42,.10);border-radius:50%;right:-40px;top:-20px}
+  .wrap{max-width:1040px;margin:0 auto;position:relative}
+  .marca{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--vinho2);font-weight:600}
+  h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.5rem,8vw,4.8rem);line-height:1.02;margin:1.1rem 0 .7rem;letter-spacing:-.02em;color:var(--vinho)}
+  .sub{font-size:clamp(1rem,2.4vw,1.2rem);color:#6b5459;max-width:38ch}
+  .linha-ouro{width:64px;height:2px;background:var(--dourado);margin:1.8rem 0}
+  .acoes{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:600;font-size:.92rem;padding:.9rem 1.4rem;border-radius:4px;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-vinho{background:var(--vinho);color:#fff}
+  .btn-vinho:hover{background:var(--vinho2)}
+  .btn-contorno{border:1px solid rgba(91,31,42,.35);color:var(--vinho)}
+  main{padding:0 1.25rem 3.5rem}
+  section{padding:3.1rem 0;border-bottom:1px solid var(--linha)}
+  section:last-of-type{border-bottom:0}
+  .olho{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dourado);font-weight:700;margin-bottom:.5rem}
+  h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.65rem,4vw,2.3rem);margin:0 0 1rem;color:var(--vinho);letter-spacing:-.01em}
+  .grade{display:grid;gap:2rem;grid-template-columns:1fr}
+  @media(min-width:820px){.grade{grid-template-columns:1.1fr .9fr;gap:3rem}}
+  p{margin:0 0 1rem}
+  .passos{list-style:none;padding:0;margin:1.4rem 0 0;counter-reset:p}
+  .passos li{counter-increment:p;position:relative;padding:.9rem 0 .9rem 2.9rem;border-bottom:1px solid var(--linha)}
+  .passos li:last-child{border-bottom:0}
+  .passos li::before{content:counter(p);position:absolute;left:0;top:.85rem;width:1.9rem;height:1.9rem;border-radius:50%;border:1px solid var(--dourado);color:var(--dourado);font-size:.8rem;display:grid;place-items:center;font-weight:700}
+  .cartao{background:#fff;border:1px solid var(--linha);border-radius:8px;padding:1.7rem;box-shadow:0 20px 45px -35px rgba(91,31,42,.55)}
+  .cartao h3{font-family:var(--serif);font-size:1.2rem;margin:0 0 1rem;color:var(--vinho)}
+  ul.lista{list-style:none;padding:0;margin:0}
+  ul.lista li{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;border-bottom:1px dashed var(--linha);font-size:.95rem}
+  ul.lista li:last-child{border-bottom:0}
+  ul.lista span:first-child{color:var(--suave)}
+  .destaque{background:var(--vinho);color:#f7ecea;border-radius:10px;padding:2.2rem 1.7rem;text-align:center}
+  .destaque h3{font-family:var(--serif);font-weight:500;font-size:1.5rem;margin:0 0 .6rem;color:#fff}
+  .destaque p{color:#e2cfcb;font-size:.94rem;margin:0 0 1.4rem}
+  .btn-creme{background:#f7ecea;color:var(--vinho)}
+  footer{background:#2e1c20;color:#c3aeb1;padding:2.4rem 1.25rem 3rem;font-size:.85rem}
+  footer strong{color:#f7ecea}
+  .aviso{border-top:1px solid rgba(255,255,255,.12);margin-top:1.4rem;padding-top:1.3rem;font-size:.77rem;color:#9c8689;line-height:1.7}
+</style>
+</head>
+<body>
+
+<div class="faixa">Conceito demonstrativo · Nexora Imperium · não é o site oficial</div>
+
+<header>
+  <div class="wrap">
+    <div class="marca">Centro Histórico · Paranaguá</div>
+    <h1>Confeitaria<br>Marielle</h1>
+    <p class="sub">Encomendas de confeitaria no Centro Histórico, com atendimento de segunda a domingo.</p>
+    <div class="linha-ouro"></div>
+    <div class="acoes">
+      <a class="btn btn-vinho" href="tel:+554134220768">Ligar (41) 3422-0768</a>
+      <a class="btn btn-contorno" href="#encomendas">Como encomendar</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="casa">
+    <div class="grade">
+      <div>
+        <div class="olho">A confeitaria</div>
+        <h2>Encomendas feitas com antecedência</h2>
+        <p>A Marielle atende no Centro Histórico de Paranaguá, na Rua Benjamin Constant. O contato de encomendas é feito pelo e-mail da própria confeitaria, e o atendimento na loja segue o horário da casa.</p>
+        <p>Esta página existe para resolver um problema simples: quem procura a confeitaria no celular precisa encontrar horário, endereço e a forma correta de encomendar em uma única tela.</p>
+      </div>
+      <aside class="cartao">
+        <h3>Horário de atendimento</h3>
+        <ul class="lista">
+          <li><span>Segunda a sábado</span><span>8h30 — 19h30</span></li>
+          <li><span>Domingo</span><span>14h30 — 19h</span></li>
+          <li><span>Encomendas</span><span>por e-mail</span></li>
+        </ul>
+        <p style="margin:1.3rem 0 0;font-size:.84rem;color:var(--suave)">Horário informado pelo estabelecimento no cadastro municipal de turismo.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="encomendas">
+    <div class="grade">
+      <div>
+        <div class="olho">Encomendas</div>
+        <h2>Do pedido à retirada</h2>
+        <ul class="passos">
+          <li><strong>Escolha o que deseja</strong> — a vitrine de produtos e os valores seriam publicados pela confeitaria.</li>
+          <li><strong>Combine a data</strong> — encomendas com antecedência, direto pelo e-mail da casa.</li>
+          <li><strong>Retire no balcão</strong> — Rua Benjamin Constant, 706, Centro Histórico.</li>
+        </ul>
+        <p style="font-size:.86rem;color:var(--suave);margin-top:1.2rem">Produtos, prazos e valores a serem confirmados pela Marielle antes de qualquer publicação.</p>
+      </div>
+      <div class="destaque">
+        <h3>Sua encomenda</h3>
+        <p>O e-mail de encomendas já existe e é o canal oficial da confeitaria.</p>
+        <a class="btn btn-creme" href="mailto:encomendas@marielleconfeitaria.com.br?subject=Encomenda%20-%20Confeitaria%20Marielle">Escrever para a confeitaria</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="onde">
+    <div class="grade">
+      <div>
+        <div class="olho">Onde estamos</div>
+        <h2>Rua Benjamin Constant, 706</h2>
+        <p>Centro Histórico, Paranaguá — PR.</p>
+        <p><a class="btn btn-vinho" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Benjamin+Constant+706+Centro+Hist%C3%B3rico+Paranagu%C3%A1+PR" target="_blank" rel="noopener">Abrir no mapa</a></p>
+      </div>
+      <aside class="cartao">
+        <h3>Sobre este conceito</h3>
+        <p style="margin:0;font-size:.9rem;color:var(--suave)">Esta página foi criada pela Nexora Imperium. O domínio marielleconfeitaria.com.br hoje exibe a página padrão da hospedagem; aqui está uma demonstração do que poderia ser publicado nele.</p>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0 0 .4rem"><strong>Confeitaria Marielle</strong> · Rua Benjamin Constant, 706 · Centro Histórico · Paranaguá — PR</p>
+    <p style="margin:0"><a href="tel:+554134220768">(41) 3422-0768</a> · <a href="mailto:encomendas@marielleconfeitaria.com.br">encomendas@marielleconfeitaria.com.br</a></p>
+    <div class="aviso">
+      Conceito demonstrativo desenvolvido pela Nexora Imperium. Não é o site oficial da empresa.<br>
+      Dados de contato e horário extraídos do cadastro público da Secretaria Municipal de Cultura e Turismo de Paranaguá em 13/12/2026. Nenhuma imagem do estabelecimento foi utilizada.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

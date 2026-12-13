@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Churrascaria Sereia — Almoço em Paranaguá | Conceito</title>
+<meta name="description" content="Conceito de página para a Churrascaria Sereia, em Paranaguá: almoço de terça a domingo, das 11h às 15h.">
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --carvao:#1b1512; --carvao2:#241b17; --brasa:#b8412a; --brasa-clara:#d9603f;
+    --creme:#f6efe6; --palha:#e8dccb; --texto:#2a201c; --suave:#6f5e52;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--creme);color:var(--texto);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .faixa{background:var(--carvao);color:var(--palha);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:.5rem 1rem}
+  .faixa a{color:var(--palha);text-decoration:none;border-bottom:1px solid rgba(232,220,203,.35)}
+  header{position:relative;background:
+      radial-gradient(circle at 15% 20%, rgba(184,65,42,.30), transparent 55%),
+      radial-gradient(circle at 85% 0%, rgba(217,96,63,.18), transparent 45%),
+      var(--carvao);
+    color:var(--creme);padding:4.5rem 1.25rem 5rem;overflow:hidden}
+  header::after{content:"";position:absolute;inset:auto 0 0 0;height:70px;
+    background:linear-gradient(to bottom right, transparent 49.5%, var(--creme) 50%)}
+  .wrap{max-width:1080px;margin:0 auto}
+  .selo{display:inline-flex;align-items:center;gap:.6rem;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#e2b9a6;border:1px solid rgba(226,185,166,.35);padding:.45rem .9rem;border-radius:999px}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.6rem,8vw,5.2rem);line-height:1.02;margin:1.4rem 0 .8rem;letter-spacing:-.02em}
+  .sub{font-size:clamp(1rem,2.6vw,1.25rem);color:#decec1;max-width:34ch}
+  .acoes{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.2rem}
+  .btn{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;font-weight:600;padding:.95rem 1.5rem;border-radius:6px;font-size:.95rem;transition:transform .15s ease, background .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-principal{background:var(--brasa);color:#fff}
+  .btn-principal:hover{background:var(--brasa-clara)}
+  .btn-vazio{border:1px solid rgba(246,239,230,.45);color:var(--creme)}
+  main{padding:0 1.25rem 4rem}
+  section{padding:3.2rem 0;border-bottom:1px solid rgba(42,32,28,.10)}
+  section:last-of-type{border-bottom:0}
+  h2{font-family:var(--serif);font-size:clamp(1.7rem,4vw,2.5rem);font-weight:600;margin:0 0 1.2rem;letter-spacing:-.01em}
+  .olho{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brasa);font-weight:700;margin-bottom:.6rem}
+  .grade{display:grid;gap:2rem;grid-template-columns:1fr}
+  @media(min-width:820px){.grade{grid-template-columns:1.15fr .85fr;gap:3.5rem}}
+  .texto p{margin:0 0 1rem;font-size:1.03rem}
+  .prato{border-left:2px solid var(--brasa);padding:.2rem 0 .2rem 1.1rem;margin:1.6rem 0;font-family:var(--serif);font-size:1.15rem;color:#3a2c25;font-style:italic}
+  ul.lista{list-style:none;padding:0;margin:0}
+  ul.lista li{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px dashed rgba(42,32,28,.18);font-size:.98rem}
+  ul.lista li:last-child{border-bottom:0}
+  ul.lista span:first-child{color:var(--suave)}
+  .cartao{background:#fff;border:1px solid rgba(42,32,28,.10);border-radius:12px;padding:1.6rem;box-shadow:0 18px 40px -30px rgba(27,21,18,.5)}
+  .cartao h3{font-family:var(--serif);font-size:1.25rem;margin:0 0 1rem}
+  .destaque{background:var(--carvao2);color:var(--creme);border-radius:12px;padding:2rem 1.6rem;text-align:center}
+  .destaque strong{display:block;font-family:var(--serif);font-size:clamp(1.5rem,4vw,2rem);margin-bottom:.4rem}
+  .destaque p{color:#cdbcb0;margin:0 0 1.3rem;font-size:.95rem}
+  footer{background:var(--carvao);color:#c9b8ac;padding:2.6rem 1.25rem 3rem;font-size:.86rem}
+  footer a{color:#e8dccb}
+  .aviso{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1.4rem;font-size:.78rem;color:#9d8b80;line-height:1.7}
+  .credito{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;align-items:center}
+  .credito strong{color:var(--creme);font-weight:600}
+</style>
+</head>
+<body>
+
+<div class="faixa">Conceito demonstrativo · Nexora Imperium · não é o site oficial</div>
+
+<header>
+  <div class="wrap">
+    <div class="selo">Paranaguá · desde sempre na brasa</div>
+    <h1>Churrascaria<br>Sereia</h1>
+    <p class="sub">Almoço de terça a domingo, das 11h às 15h, no bairro João Gualberto.</p>
+    <div class="acoes">
+      <a class="btn btn-principal" href="tel:+554137215193">Ligar (41) 3721-5193</a>
+      <a class="btn btn-vazio" href="#onde">Como chegar</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="almoco">
+    <div class="grade">
+      <div class="texto">
+        <div class="olho">O almoço</div>
+        <h2>Churrasco servido no prato, todos os dias</h2>
+        <p>Carnes nobres assadas na brasa, acompanhadas de arroz, maionese, farofa, salada e feijão cavalo. É o almoço completo da casa, servido de terça a domingo.</p>
+        <div class="prato">“Churrasco de carnes nobres acompanhados de arroz, maionese, farofa, salada e feijão cavalo.”</div>
+        <p>Para grupos e famílias, o ideal é chegar cedo: o salão funciona das 11h às 15h e o movimento se concentra no início do horário.</p>
+      </div>
+      <aside class="cartao">
+        <h3>Horário de funcionamento</h3>
+        <ul class="lista">
+          <li><span>Terça a domingo</span><span>11h — 15h</span></li>
+          <li><span>Segunda-feira</span><span>fechado</span></li>
+        </ul>
+        <p style="margin:1.3rem 0 0;font-size:.86rem;color:var(--suave)">Horário informado pelo estabelecimento no cadastro municipal de turismo.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="onde">
+    <div class="grade">
+      <div class="texto">
+        <div class="olho">Onde estamos</div>
+        <h2>Rua Nestor Victor, 411</h2>
+        <p>João Gualberto, Paranaguá — PR.</p>
+        <p><a class="btn btn-principal" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Nestor+Victor+411+Jo%C3%A3o+Gualberto+Paranagu%C3%A1+PR" target="_blank" rel="noopener">Abrir no mapa</a></p>
+      </div>
+      <div class="destaque">
+        <strong>Almoço em família</strong>
+        <p>Mesas para grupos, atendimento no salão e churrasco servido no prato.</p>
+        <a class="btn btn-vazio" href="tel:+554137215193">Reservar pelo telefone</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="olho">Contato</div>
+    <h2>Fale com a casa</h2>
+    <div class="grade">
+      <div class="texto">
+        <ul class="lista">
+          <li><span>Telefone</span><span><a href="tel:+554137215193">(41) 3721-5193</a></span></li>
+          <li><span>E-mail</span><span><a href="mailto:churrascariasereia@gmail.com">churrascariasereia@gmail.com</a></span></li>
+          <li><span>Facebook</span><span><a href="https://facebook.com/Restaurante-e-Churrascaria-Sereia-383429295065273/" target="_blank" rel="noopener">Página da casa</a></span></li>
+        </ul>
+      </div>
+      <aside class="cartao">
+        <h3>Este é um conceito</h3>
+        <p style="margin:0;font-size:.9rem;color:var(--suave)">Esta página foi criada pela Nexora Imperium para mostrar como a Sereia poderia se apresentar na internet. Cardápio, fotos e WhatsApp oficiais seriam inseridos pela própria casa.</p>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="credito">
+      <div><strong>Churrascaria Sereia</strong><br>Rua Nestor Victor, 411 · João Gualberto · Paranaguá — PR</div>
+      <div><a href="tel:+554137215193">(41) 3721-5193</a></div>
+    </div>
+    <div class="aviso">
+      Conceito demonstrativo desenvolvido pela Nexora Imperium. Não é o site oficial da empresa.<br>
+      Dados de contato e horário extraídos do cadastro público da Secretaria Municipal de Cultura e Turismo de Paranaguá em 13/12/2026. Nenhuma imagem do estabelecimento foi utilizada.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
